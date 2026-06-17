@@ -1,6 +1,6 @@
 #include <stdio.h>
 main (){
-  printf("Ishan Urgaonkar\n");
+  printf("Prachi Urgaonkar\n");
   return 0;
 
 }
